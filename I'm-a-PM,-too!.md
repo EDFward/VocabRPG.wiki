@@ -1,4 +1,6 @@
-# Milestones
+# Game design document for Items Prison Break
+
+## Milestones
 
 Week 6 (3/18 - 3/24/2015) - Game Mechanism 
 
