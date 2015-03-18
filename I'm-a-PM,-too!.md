@@ -1,4 +1,4 @@
-# Game design document for Items Prison Break
+# Game Design for Items Prison Break
 
 ## Milestones
 
