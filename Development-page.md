@@ -51,36 +51,33 @@ The level designs should consider opponents of different difficulties, along wit
 
 #Milestones
 
-###Week 1 (2/11 - 2/17/2015)
+### Week 6 (3/16 – 3/20/2015)
 
-- Finish Game Design Document
+1. Start to develop the user data management system
+2. Show the user’s status in the screen
 
-###Week 2 (2/18 - 2/24/2015) - finishing a playable build
+### Week 7 (3/23 – 3/27/2015)
 
-- Build simple characters and enemies
-- Develop matching mechanism in the lower screen
-- Connect matching and combat actions
-- Finish basic combat scene
+1. Continue to finish the memory model
+2. Design the level transition
 
-###Week 3 (2/25 - 3/3/2015)
+### Week 8 (3/30 – 4/3/2015)
 
-- Add HP and MP to characters and monsters
-- Design different actions according to the matching operations in terms of time, pattern and types of blocks
+1. Display the relationship between character and memory model
 
-###Week 4 (3/4 - 3/10/2015) - finishing core gameplay
+### Week 9 (4/6 – 4/10/2015)
 
-- Finish combat system
-- Develop different enemies for different levels
+1. Design and implement different monsters and different word choosing mechanism
 
-###Week 5 (3/11 - 3/17/2015)
+### Week 10 (4/13 – 4/17/2015)
 
-- Develop Level select scene
-- Develop inventory system
-- Design character development systems
+1. Polish and finish the user data management system and memory model
 
-###Week 6 (3/18 - 3/24/2015) - finishing the polish
+### Week 11 (4/20 – 4/24/2015)
 
-- Add more effects for matching and fighting
-- Integrate analytics
-- Screenshots
-- Write game description for App store
+1. Design and implement the start page of the game
+2. Integrated Analytics
+
+### Week 11 (4/20 – 4/24/2015)
+
+1. Prepare for the game presentation
