@@ -59,10 +59,10 @@ The level designs should consider opponents of different difficulties, along wit
 
 ## Week 7 (3/23 – 3/27/2015)
 
-1.Continue to finish the memory model (presentation)  
-2.Pick Word Mechanism  
-3.Design the level transition  
-    - Add one monster and a scene
+1.Continue to finish the memory model (presentation) [ √ ]
+2.Pick Word Mechanism [ √ ]
+3.Design the level transition  [ √ ]
+    - Add one monster and a scene  [ √ ]
 
 ## Week 8 (3/30 – 4/3/2015)
 
