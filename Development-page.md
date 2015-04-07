@@ -68,10 +68,12 @@ The level designs should consider opponents of different difficulties, along wit
 
 1. Display the relationship between character and memory model
     - Hero's HP and attack strength  
-2.  Design difficulty change 
+2. Design difficulty change 
+3. Design and refine the level transition mechanism
 
 ## Week 9 (4/6 – 4/10/2015)
 1. Design and implement different monsters and different word choosing mechanism
+2. Implement most levels
 
 ## Week 10 (4/13 – 4/17/2015)
 1. Polish and finish the user data management system and memory model
