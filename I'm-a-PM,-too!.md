@@ -11,9 +11,9 @@ Week 6 (3/18 - 3/24/2015) - Game Mechanism
     - [ √ ] Design level layout for level 2
 
 Week 7 (3/25 - 3/31/2015) - Level 2 
-- Finish item switching mechanism
-- Implement item hierarchy design
-- Finish Level 2 level layout
+- [ √ ] Finish item switching mechanism
+- [ √ ] Implement item hierarchy design
+- [ √ ] Finish Level 2 level layout
 - Add asset list
 
 Week 8 (4/1 - 4/7) - Refine item / obstacle design 
@@ -25,7 +25,9 @@ Week 9 (4/8 - 4/14) - Level 3 / Polish interactions
 - Finish level 3
 - Animations
 - Design level 4 & 5
+- Poster
 
 Week 10 (4/15 - 4/21) - Level 4
+- Finish level 4 & 5
 
 Week 11 (4/22 - 4/28) - Level 5 / Game test / Final refinement
