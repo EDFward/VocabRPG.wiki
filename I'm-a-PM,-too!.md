@@ -14,12 +14,12 @@ Week 7 (3/25 - 3/31/2015) - Level 2
 - [ √ ] Finish item switching mechanism
 - [ √ ] Implement item hierarchy design
 - [ √ ] Finish Level 2 level layout
-- Add asset list
+- [ √ ] Add asset list
 
 Week 8 (4/1 - 4/7) - Refine item / obstacle design 
-- Level selection
-- Design/Implement obstacle system
-- Implement prototypes of throwing items (CCB file)
+- [ √ ] Level selection
+- [ √ ] Design/Implement obstacle system
+- [ √ ] Implement prototypes of throwing items (CCB file)
 
 Week 9 (4/8 - 4/14) - Level 3 / Polish interactions
 - Finish level 3
