@@ -80,7 +80,7 @@ The level designs should consider opponents of different difficulties, along wit
 
 ## Week 11 (4/20 – 4/24/2015)
 1. Design and implement the start page of the game [ √ ]
-2. Integrated Analytics
+2. Integrated Analytics [ √ ] 
 
 ## Week 11 (4/27 – 5/1/2015)
-1. Prepare for the game presentation
+1. Prepare for the game presentation [ √ ] 
